@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ZenCorp Lister — In-House Listing Tool</title>
+<style>
+  :root { --orange:#ee4d2d; --ink:#1f2328; --muted:#57606a; --bg:#fafafa; --card:#ffffff; --line:#e5e7eb; }
+  * { box-sizing:border-box; margin:0; padding:0; }
+  body { font-family:-apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; color:var(--ink); background:var(--bg); line-height:1.6; }
+  .wrap { max-width:860px; margin:0 auto; padding:48px 24px; }
+  header { border-bottom:1px solid var(--line); padding-bottom:32px; margin-bottom:32px; }
+  .badge { display:inline-block; background:#fff1ec; color:var(--orange); font-size:13px; font-weight:600; padding:4px 12px; border-radius:999px; margin-bottom:16px; }
+  h1 { font-size:34px; letter-spacing:-0.5px; }
+  .tagline { font-size:18px; color:var(--muted); margin-top:8px; }
+  h2 { font-size:20px; margin:32px 0 12px; }
+  p { color:var(--muted); margin-bottom:12px; }
+  .grid { display:grid; grid-template-columns:repeat(auto-fit, minmax(240px, 1fr)); gap:16px; margin-top:16px; }
+  .card { background:var(--card); border:1px solid var(--line); border-radius:12px; padding:20px; }
+  .card h3 { font-size:15px; margin-bottom:6px; }
+  .card p { font-size:14px; margin:0; }
+  ul { color:var(--muted); padding-left:20px; }
+  li { margin-bottom:6px; }
+  .note { background:#fff8f0; border:1px solid #f5d9b8; border-radius:12px; padding:16px 20px; margin-top:32px; font-size:14px; color:#7a5a2e; }
+  footer { margin-top:48px; padding-top:24px; border-top:1px solid var(--line); font-size:13px; color:var(--muted); }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <span class="badge">Private In-House Tool</span>
+    <h1>ZenCorp Lister</h1>
+    <p class="tagline">A single-merchant desktop application for managing our own Shopee Malaysia and Lazada Malaysia product listings.</p>
+  </header>
+
+  <h2>What it does</h2>
+  <p>ZenCorp Lister is a Windows desktop application (Electron) operated exclusively by ZenCorp to manage listings on our own marketplace shops. It is not distributed, sold, or offered to third-party sellers.</p>
+
+  <div class="grid">
+    <div class="card">
+      <h3>Listing Creation</h3>
+      <p>Creates and updates product listings on our own shops, including pre-order items with a 19-day ship-out window.</p>
+    </div>
+    <div class="card">
+      <h3>Media Upload</h3>
+      <p>Uploads product photos, including per-variation images, via official marketplace APIs.</p>
+    </div>
+    <div class="card">
+      <h3>Stock &amp; Pricing Sync</h3>
+      <p>Keeps stock levels and prices consistent across our shops.</p>
+    </div>
+    <div class="card">
+      <h3>Order Retrieval</h3>
+      <p>Retrieves order details for fulfilment of our own pre-order stock.</p>
+    </div>
+  </div>
+
+  <h2>API modules used</h2>
+  <ul>
+    <li>Product — create/update items, variations, stock, price</li>
+    <li>MediaSpace — product image upload</li>
+    <li>Shop — shop profile and status</li>
+    <li>Logistics — shipping channel information for our own orders</li>
+  </ul>
+
+  <div class="note">
+    <strong>Note for platform reviewers:</strong> this is a private, single-user desktop application with no login system and no third-party access. It exists solely to manage listings for our own seller accounts. There is no public download; this page serves as the product reference for API review purposes.
+  </div>
+
+  <footer>
+    ZenCorp &middot; Malaysia &middot; Contact available via our seller accounts on Shopee and Lazada Malaysia.
+  </footer>
+</div>
+</body>
+</html>
